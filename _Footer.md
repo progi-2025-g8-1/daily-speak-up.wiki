@@ -1,1 +1,1 @@
-Naziv tima
+Emil i programeri
