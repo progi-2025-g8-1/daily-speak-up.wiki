@@ -12,6 +12,16 @@ _Fakultet elektrotehnike i računarstva_
 
 **Naziv tima:** Emil i programeri
 
+**Članovi:**
+
+- Emil Popović
+- Matej Jurasić
+- Lara Brečić
+- Mate Jakovljev
+- Kristijan Bilanović
+- Lara Desnica
+- Nika Valić
+
 **Nastavnik:** Vlado Sruk
 
 
