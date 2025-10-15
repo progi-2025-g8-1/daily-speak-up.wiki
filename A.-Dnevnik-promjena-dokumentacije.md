@@ -1,8 +1,8 @@
-| Rev. | Opis promjene/dodatka | Autori   | Datum      |
-| ---- |:--------------------- |:-------  |:---------- |
-|  0.1 | Napravljen predložak  |Nika Valić| 13.10.2025 |
-|  0.2 |                       |          |            |
-|      |                       |          |            |
+| Rev. | Opis promjene/dodatka    | Autori      | Datum      |
+| ---- |:-------------------------|:------------|:-----------|
+|  0.1 | Napravljen predložak     |Nika Valić   | 13.10.2025 |
+|  0.2 | Popravljeno ime projekta |Matej Jurasić| 14.10.2025 |
+|  0.3 |                          |             |            |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
