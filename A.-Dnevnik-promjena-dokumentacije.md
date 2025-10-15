@@ -1,11 +1,11 @@
-| Rev.  | Opis promjene/dodatka      | Autori        | Datum       |
-|-------|----------------------------|---------------|-------------|
-| 0.0.0 | Napravljen predložak       | Nika Valić    | 13.10.2025. |
-| 0.0.1 | Popravljeno ime projekta   | Matej Jurasić | 14.10.2025. |
-| 0.0.2 | Dodan opis projekta        | Matej Jurasić | 15.10.2025. |
-| 0.0.3 | Osvježena početna stranica | Matej Jurasić | 15.10.2025. |
-| 0.0.4 | Dodani članovi tima        | Matej Jurasić | 15.10.2025. |
-
+| Rev.  | Opis promjene/dodatka      | Autori              | Datum       |
+|-------|----------------------------|---------------------|-------------|
+| 0.0.0 | Napravljen predložak       | Nika Valić          | 13.10.2025. |
+| 0.0.1 | Popravljeno ime projekta   | Matej Jurasić       | 14.10.2025. |
+| 0.0.2 | Dodan opis projekta        | Matej Jurasić       | 15.10.2025. |
+| 0.0.3 | Osvježena početna stranica | Matej Jurasić       | 15.10.2025. |
+| 0.0.4 | Dodani članovi tima        | Matej Jurasić       | 15.10.2025. |
+| 0.0.5 | Dodan dnevnik 1. sastanka  | Kristijan Bilanović | 15.10.2025. |
 
 <!-- Nemoj brisati komentar! -->
 <!-- č ć š đ ž  Č Ć Š Ž -->
