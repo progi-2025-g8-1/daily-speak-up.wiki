@@ -6,7 +6,8 @@
 | 0.0.3 | Osvježena početna stranica    | Matej Jurasić       | 15.10.2025. |
 | 0.0.4 | Dodani članovi tima           | Matej Jurasić       | 15.10.2025. |
 | 0.0.5 | Dodan dnevnik 1. sastanka     | Kristijan Bilanović | 15.10.2025. |
-| 0.0.6 | Popravljena akademska godina  |  Nika Valić         | 16.10.2025. |
+| 0.0.6 | Popravljena akademska godina  | Nika Valić          | 16.10.2025. |
+| 0.0.7 | Dodani sastanci               | Emil Popović        | 16.10.2025. |
 
 <!-- Nemoj brisati komentar! -->
 <!-- č ć š đ ž  Č Ć Š Ž -->
