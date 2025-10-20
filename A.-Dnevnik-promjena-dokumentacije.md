@@ -8,7 +8,7 @@
 | 0.0.5 | Dodan dnevnik 1. sastanka     | Kristijan Bilanović | 15.10.2025. |
 | 0.0.6 | Popravljena akademska godina  | Nika Valić          | 16.10.2025. |
 | 0.0.7 | Dodani sastanci               | Emil Popović        | 16.10.2025. |
-| 0.0.8 | Dodani NF zahtjefi            | Lara Brečić i Kristijan Bilanović | 20.10.2025.|
+| 0.0.8 | Dodani NF zahtjevi            | Lara Brečić i Kristijan Bilanović | 20.10.2025.|
 
 <!-- Nemoj brisati komentar! -->
 <!-- č ć š đ ž  Č Ć Š Ž -->
