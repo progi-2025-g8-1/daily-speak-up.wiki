@@ -9,7 +9,7 @@
 | 0.0.6 | Popravljena akademska godina  | Nika Valić          | 16.10.2025. |
 | 0.0.7 | Dodani sastanci               | Emil Popović        | 16.10.2025. |
 | 0.0.8 | Dodani NF zahtjevi            | Lara Brečić i Kristijan Bilanović | 20.10.2025.|
-| 0.0.8 | Dodani dionici                | Lara Desnica i Nika Valić | 20.10.2025.|
+| 0.0.9 | Dodani dionici                | Lara Desnica i Nika Valić | 20.10.2025.|
 
 
 <!-- Nemoj brisati komentar! -->
