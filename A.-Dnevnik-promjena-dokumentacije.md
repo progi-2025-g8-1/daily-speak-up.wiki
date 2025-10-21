@@ -11,6 +11,7 @@
 | 0.0.8 | Dodani NF zahtjevi            | Lara Brečić i Kristijan Bilanović | 20.10.2025.|
 | 0.0.9 | Dodani dionici                | Lara Desnica i Nika Valić | 20.10.2025.|
 | 0.0.10| Dodani obrasci uporabe        | Matej Jurasić i Emil Popović | 21.10.2025.|
+| 0.0.11| Dodani funkcionalni zahtjevi  | Matej Jurasić i Emil Popović | 21.10.2025.|
 
 
 <!-- Nemoj brisati komentar! -->
