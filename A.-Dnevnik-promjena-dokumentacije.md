@@ -13,10 +13,10 @@
 | 0.0.10| Dodani obrasci uporabe        | Matej Jurasić i Emil Popović | 21.10.2025.|
 | 0.0.11| Dodani funkcionalni zahtjevi  | Matej Jurasić i Emil Popović | 21.10.2025.|
 | 0.0.12| Dodatno uređeni i dodani funkcionalni zahtjevi | Mate Jakovljev | 22.10.2025.|
-| 0.0.13 | Dodani akteri i njihovi funkcijski zahtjevi  | Lara Desnica i Nika Valić          | 22.10.2025. |
+| 0.0.13 | Dodani akteri i njihovi funkcionalni zahtjevi  | Lara Desnica i Nika Valić          | 22.10.2025. |
 | 0.0.14 | Dodana postojeća slična rješenja | Nika Valić          | 22.10.2025. |
 | 0.0.15 | Korekcija nefunkcionalnih zahtjeva | Emil Popović | 22.10.2025. |
-
+| 0.0.16 | Dodani kriteriji prihvaćanja funkcionalnih zahtjeva  | Matej Jurasić | 22.10.2025. |
 
 <!-- Nemoj brisati komentar! -->
 <!-- č ć š đ ž  Č Ć Š Ž -->
