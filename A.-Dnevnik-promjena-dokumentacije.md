@@ -17,6 +17,8 @@
 | 0.0.14 | Dodana postojeća slična rješenja | Nika Valić          | 22.10.2025. |
 | 0.0.15 | Korekcija nefunkcionalnih zahtjeva | Emil Popović | 22.10.2025. |
 | 0.0.16 | Dodani kriteriji prihvaćanja funkcionalnih zahtjeva  | Matej Jurasić | 22.10.2025. |
+| 0.0.17 | Popravljeni akteri i njihovi funkcionalni zahtjevi   | Matej Jurasić | 22.10.2025. |
+
 
 <!-- Nemoj brisati komentar! -->
 <!-- č ć š đ ž  Č Ć Š Ž -->
