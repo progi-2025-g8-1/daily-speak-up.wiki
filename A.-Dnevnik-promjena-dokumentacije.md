@@ -13,6 +13,7 @@
 | 0.0.10| Dodani obrasci uporabe        | Matej Jurasić i Emil Popović | 21.10.2025.|
 | 0.0.11| Dodani funkcionalni zahtjevi  | Matej Jurasić i Emil Popović | 21.10.2025.|
 | 0.0.12| Dodatno uređeni i dodani funkcionalni zahtjevi | Mate Jakovljev | 22.10.2025.|
+| 0.0.13 | Dodani kateri i njihovi funkcijski zahtjevi  | Lara Desnica i Nika Valić          | 22.10.2025. |
 
 
 <!-- Nemoj brisati komentar! -->
