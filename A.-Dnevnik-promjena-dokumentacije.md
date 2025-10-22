@@ -15,7 +15,7 @@
 | 0.0.12| Dodatno uređeni i dodani funkcionalni zahtjevi | Mate Jakovljev | 22.10.2025.|
 | 0.0.13 | Dodani akteri i njihovi funkcijski zahtjevi  | Lara Desnica i Nika Valić          | 22.10.2025. |
 | 0.0.14 | Dodana postojeća slična rješenja | Nika Valić          | 22.10.2025. |
-
+| 0.0.15 | Korekcija nefunkcionalnih zahtjeva | Emil Popović | 22.10.2025. |
 
 
 <!-- Nemoj brisati komentar! -->
