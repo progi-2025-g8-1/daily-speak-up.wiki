@@ -19,6 +19,8 @@
 | 0.0.16 | Dodani kriteriji prihvaćanja funkcionalnih zahtjeva  | Matej Jurasić | 22.10.2025. |
 | 0.0.17 | Popravljeni akteri i njihovi funkcionalni zahtjevi   | Matej Jurasić | 22.10.2025. |
 | 0.0.18 | Dorađeni nefunkcionalni zahtjevi, dodan kriterij prihvaćanja NFZ-ova. | Kristijan Bilanović | 22.10.2025. |
+| 0.0.19 | Dodani visokorazinski dijagram obrazaca uporabe cijelog sustava | Nika Valić | 23.10.2025. |
+
 
 <!-- Nemoj brisati komentar! -->
 <!-- č ć š đ ž  Č Ć Š Ž -->
