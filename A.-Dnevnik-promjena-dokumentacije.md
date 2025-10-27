@@ -21,6 +21,8 @@
 | 0.0.18 | Dorađeni nefunkcionalni zahtjevi, dodan kriterij prihvaćanja NFZ-ova. | Kristijan Bilanović | 22.10.2025. |
 | 0.0.19 | Dodani visokorazinski dijagram obrazaca uporabe cijelog sustava | Nika Valić | 23.10.2025. |
 | 0.0.20 | Dodan dnevnik 3. sastanka | Kristijan Bilanović | 23.10.2025. |
+| 0.0.21 | Dodani dijagrami obrasca uporabe za specifične karakteristike aplikacije | Nika Valić | 27.10.2025. |
+
 
 
 <!-- Nemoj brisati komentar! -->
