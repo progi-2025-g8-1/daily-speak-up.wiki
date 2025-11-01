@@ -25,6 +25,7 @@
 | 0.0.22 | Dodani dijagrami obrasca uporabe za specifične karakteristike aplikacije | Lara Desnica | 30.10.2025. |
 | 0.0.23 | Povezani use casovi i funkcionalni zahtjevi | Matej Jurasic | 30.10.2025. |
 | 0.0.24 | Maknut apple login | Matej Jurasic | 30.10.2025. |
+| 0.0.25 | Dokumentacija baze podataka | Mate Jakovljev | 1.11.2025. |
 
 <!-- Nemoj brisati komentar! -->
 <!-- č ć š đ ž  Č Ć Š Ž -->
