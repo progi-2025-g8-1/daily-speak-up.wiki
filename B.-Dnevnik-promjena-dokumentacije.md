@@ -30,6 +30,10 @@
 | 0.0.27 | Dodana arhitektura (opis arhitekture) | Nika Valić | 4.11.2025.
 | 0.0.27 | Dodan sastanak | Emil Popović | 5.11.2025.
 | 0.0.28 | Proširenje opisa arhitekture | Emil Popović | 5.11.2025.
+| 0.0.29 | Izmjene dijagrama | Nika Valić | 11.11.2025.
+| 0.0.30 | Dodan opis arhitekture sustava | Nika Valić i Emil Popović | 11.11.2025.
+| 0.0.31 | Popravljen dijagram baze podataka | Emil Popović | 11.11.2025.
+| 0.0.32 | Dodane rehnologije za implementaciju aplikacije | Matej Jurasić | 11.11.2025.
 
 <!-- Nemoj brisati komentar! -->
 <!-- č ć š đ ž  Č Ć Š Ž -->
