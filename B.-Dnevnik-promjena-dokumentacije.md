@@ -37,6 +37,7 @@
 | 0.0.34 | Dodan dijagram klasa | Nika Valić | 11.11.2025.
 | 0.0.35 | Upute za razvoj i deployment (poglavlje 8) | Emil Popović | 12.11.2025.
 | 0.0.36 | Migracija sa Auth0 na SuperTokens | Matej Jurasić | 12.11.2025.
+| 0.0.37 | Korekcija nefunkcionalnih zahtjeva | Lara Brečić | 12.11.2025. |
 
 <!-- Nemoj brisati komentar! -->
 <!-- č ć š đ ž  Č Ć Š Ž -->
