@@ -39,6 +39,7 @@
 | 0.0.36 | Migracija sa Auth0 na SuperTokens | Matej Jurasić | 12.11.2025.
 | 0.0.37 | Korekcija nefunkcionalnih zahtjeva | Lara Brečić | 12.11.2025. |
 | 0.0.38 | Migracija s Auth0 na SuperTokens | Emil Popović | 13.11.2025.
+| 0.0.39 | Dodan ER dijagram baze podataka | Mate Jakovljev | 19.12.2025.
 
 <!-- Nemoj brisati komentar! -->
 <!-- č ć š đ ž  Č Ć Š Ž -->
