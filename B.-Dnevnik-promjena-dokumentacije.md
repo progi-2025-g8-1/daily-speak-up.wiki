@@ -16,10 +16,6 @@
 | 0.0.13 | Dodani akteri i njihovi funkcionalni zahtjevi  | Lara Desnica i Nika Valić          | 22.10.2025. |
 | 0.0.14 | Dodana postojeća slična rješenja | Nika Valić          | 22.10.2025. |
 | 0.0.15 | Korekcija nefunkcionalnih zahtjeva | Emil Popović | 22.10.2025. |
-| 0.0.16 | Popravljene greške u dijagramima | Nika Valić | 22.10.2025. |
-| 0.0.17 | Dodan opis arhitekture | Nika Valić | 22.10.2025. |
-
-
 | 0.0.16 | Dodani kriteriji prihvaćanja funkcionalnih zahtjeva  | Matej Jurasić | 22.10.2025. |
 | 0.0.17 | Popravljeni akteri i njihovi funkcionalni zahtjevi   | Matej Jurasić | 22.10.2025. |
 | 0.0.18 | Dorađeni nefunkcionalni zahtjevi, dodan kriterij prihvaćanja NFZ-ova. | Kristijan Bilanović | 22.10.2025. |
@@ -38,12 +34,14 @@
 | 0.0.31 | Dodan opis arhitekture sustava | Nika Valić i Emil Popović | 11.11.2025.
 | 0.0.32 | Popravljen dijagram baze podataka | Emil Popović | 11.11.2025.
 | 0.0.33 | Dodane tehnologije za implementaciju aplikacije | Matej Jurasić | 11.11.2025.
-| 0.0.34 | Dodan dijagram klasa | Nika Valić | 11.11.2025.
+| 0.0.34 | Dodan dijagram klasa | Nika Valić | 11.11.2025. |
 | 0.0.35 | Upute za razvoj i deployment (poglavlje 8) | Emil Popović | 12.11.2025.
 | 0.0.36 | Migracija sa Auth0 na SuperTokens | Matej Jurasić | 12.11.2025.
 | 0.0.37 | Korekcija nefunkcionalnih zahtjeva | Lara Brečić | 12.11.2025. |
-| 0.0.38 | Migracija s Auth0 na SuperTokens | Emil Popović | 13.11.2025.
-| 0.0.39 | Dodan ER dijagram baze podataka | Mate Jakovljev | 19.12.2025.
+| 0.0.38 | Migracija s Auth0 na SuperTokens | Emil Popović | 13.11.2025. |
+| 0.0.39 | Dodan ER dijagram baze podataka | Mate Jakovljev | 19.12.2025.|
+| 0.0.40 | Popravljene greške u dijagramima | Nika Valić | 20.12.2025. |
+| 0.0.41 | Dodan opis arhitekture | Nika Valić | 20.12.2025. |
 
 <!-- Nemoj brisati komentar! -->
 <!-- č ć š đ ž  Č Ć Š Ž -->
