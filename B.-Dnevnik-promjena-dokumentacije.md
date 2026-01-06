@@ -42,6 +42,7 @@
 | 0.0.39 | Dodan ER dijagram baze podataka | Mate Jakovljev | 19.12.2025.|
 | 0.0.40 | Popravljene greške u dijagramima | Nika Valić | 20.12.2025. |
 | 0.0.41 | Dodan opis arhitekture | Nika Valić | 20.12.2025. |
+| 0.0.42 | Dodan UML dijagram stanja | Lara Desnica | 6.1.2026. |
 
 <!-- Nemoj brisati komentar! -->
 <!-- č ć š đ ž  Č Ć Š Ž -->
