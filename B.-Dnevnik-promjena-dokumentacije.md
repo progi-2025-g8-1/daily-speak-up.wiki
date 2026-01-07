@@ -44,6 +44,7 @@
 | 0.0.41 | Dodan opis arhitekture | Nika Valić | 20.12.2025. |
 | 0.0.42 | Dodan UML dijagram stanja | Lara Desnica | 6.1.2026. |
 | 0.0.43 | Dodan UML dijagram aktivnosti | Lara Desnica | 6.1.2026. |
+| 0.0.44 | Dodan dijagram komponenata | Lara Desnica | 7.1.2026. |
 
 <!-- Nemoj brisati komentar! -->
 <!-- č ć š đ ž  Č Ć Š Ž -->
