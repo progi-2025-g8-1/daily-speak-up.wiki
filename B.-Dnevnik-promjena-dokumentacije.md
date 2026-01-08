@@ -46,6 +46,7 @@
 | 0.0.43 | Dodan UML dijagram aktivnosti | Lara Desnica | 6.1.2026. |
 | 0.0.44 | Dodan dijagram razmještaja | Lara Desnica | 7.1.2026. |
 | 0.0.45 | Dodan dijagram komponenata | Lara Desnica | 7.1.2026. |
+| 0.0.46 | Promijenjen dijagram aktivnosti | Lara Desnica | 8.1.2026. |
 
 <!-- Nemoj brisati komentar! -->
 <!-- č ć š đ ž  Č Ć Š Ž -->
