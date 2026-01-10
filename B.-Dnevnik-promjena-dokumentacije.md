@@ -48,6 +48,7 @@
 | 0.0.45 | Dodan dijagram komponenata | Lara Desnica | 7.1.2026. |
 | 0.0.46 | Promijenjen dijagram aktivnosti | Lara Desnica | 8.1.2026. |
 | 0.0.47 | Promijenjen dijagram razmještaja | Lara Desnica | 8.1.2026. |
+| 0.0.48 | Uređen ER dijagram | Mate Jakovljev | 10.1.2026. |
 
 <!-- Nemoj brisati komentar! -->
 <!-- č ć š đ ž  Č Ć Š Ž -->
