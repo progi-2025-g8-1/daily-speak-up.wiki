@@ -9,6 +9,7 @@
  5    | 12.11.2025.  | [5. Tjedni sastanak](https://github.com/progi-2025-g8-1/daily-speak-up/issues/72)
  6    | 11.12.2025.  | [6. Tjedni sastanak](https://github.com/progi-2025-g8-1/daily-speak-up/issues/92)
  7    | 22.12.2025.  | [7. Tjedni sastanak](https://github.com/progi-2025-g8-1/daily-speak-up/issues/106)
+ 8    |   8.1.2026.  | [8. Tjedni sastanak](https://github.com/progi-2025-g8-1/daily-speak-up/issues/119)
 
 ## Plan rada
 
