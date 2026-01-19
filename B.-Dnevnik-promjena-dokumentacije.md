@@ -52,6 +52,8 @@
 | 0.0.49 | Izmijenjeni dijagrami stanja i aktivnosti  | Lara Desnica | 15.1.2026. |
 | 0.0.50 | Testiranje komponenti i integracijski testovi | Emil Popović | 18.1.2026. |
 | 0.0.51 | Ispravljene pravopisne pogreške  | Lara Desnica | 19.1.2026. |
+| 0.0.52 | Dodan novi dijagram komponenata | Lara Desnica | 19.1.2026. |
+| 0.0.53 | Ispravljeni popratni tekstovi od dijagrama stanja i aktivnosti | Lara Desnica | 19.1.2026. |
 
 <!-- Nemoj brisati komentar! -->
 <!-- č ć š đ ž  Č Ć Š Ž -->
