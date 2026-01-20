@@ -54,6 +54,7 @@
 | 0.0.51 | Ispravljene pravopisne pogreške  | Lara Desnica | 19.1.2026. |
 | 0.0.52 | Dodan novi dijagram komponenata | Lara Desnica | 19.1.2026. |
 | 0.0.53 | Ispravljeni popratni tekstovi od dijagrama stanja i aktivnosti | Lara Desnica | 19.1.2026. |
+| 0.0.54 | E2E ispitivanje | Emil Popović | 20.1.2026. |
 
 <!-- Nemoj brisati komentar! -->
 <!-- č ć š đ ž  Č Ć Š Ž -->
