@@ -13,10 +13,22 @@
 
 ## Plan rada
 
+| Tjedan | Aktivnost na projektu | Angažirani članovi |
+|:------:|----------------------|-------------------|
+| **2.** | • Uspostava komunikacije među članovima tima<br>• Uspostava GitHub repozitorija | Emil Popović, Kristijan Bilanović, Mate Jakovljev, Matej Jurašić, Lara Brečić, Lara Desnica, Nika Valić |
+| **3.** | • Definiranje funkcijskih i nefunkcijskih zahtjeva<br>• Razrada UML dijagrama<br>• Dizajniranje aplikacije | Emil Popović, Kristijan Bilanović, Mate Jakovljev, Matej Jurašić, Lara Brečić, Lara Desnica, Nika Valić |
+| **4.** | • Rad na bazi podataka<br>• Razrada dijagrama baze podataka<br>• Dokumentacija<br>• Funkcionalni login<br>• Onboarding | Mate Jakovljev, Lara Desnica, Nika Valić, Emil Popović, Matej Jurašić, Kristijan Bilanović, Lara Brečić |
+| **5.** | • Integracija Gemini API-ja<br>• SuperTokens protokol<br>• Dokumentacija<br>• Deployment | Kristijan Bilanović, Emil Popović, Matej Jurašić |
+| **6.** | • Dokumentacija<br>• Home page | Lara Brečić, Kristijan Bilanović, Emil Popović, Matej Jurašić |
+| **7.** | • Email sustav<br>• S3 wrapper<br>• Pokretanje govora | Emil Popović, Matej Jurašić, Kristijan Bilanović, Lara Brečić|
+| **10.** | • Snimanje videa<br>• Sustav prijateljstva | Emil Popović, Kristijan Bilanović, Mate Jakovljev, Matej Jurašić, Lara Brečić, Lara Desnica, Nika Valić |
+| **11.** | • Završni radovi na backendu<br>• Završni radovi na frontendu | Emil Popović, Kristijan Bilanović, Mate Jakovljev, Matej Jurašić, Lara Brečić, Lara Desnica, Nika Valić |
+| **12.** | • Testiranje<br>• Dokumentacija | Emil Popović, Kristijan Bilanović, Lara Desnica, Nika Valić |
+
 ## Tablica aktivnosti
 
 ## Dijagram pregleda promjena
-
+ 
 ## Kjučni izazovi i rješenja
 
 ### 1. Migracija s Auth0 na SuperTokens
