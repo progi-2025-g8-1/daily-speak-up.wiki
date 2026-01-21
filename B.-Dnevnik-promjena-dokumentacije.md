@@ -57,6 +57,8 @@
 | 0.0.54 | E2E ispitivanje | Emil Popović | 20.1.2026. |
 | 0.0.55 | Upute za administratora | Emil Popović | 20.1.2026. |
 | 0.0.56 | Zaključak i budući rad | Nika Valić | 21.1.2026. |
+| 0.0.57 | Plan rada upisan | Nika Valić | 21.1.2026. |
+
 
 <!-- Nemoj brisati komentar! -->
 <!-- č ć š đ ž  Č Ć Š Ž -->
