@@ -59,6 +59,7 @@
 | 0.0.56 | Zaključak i budući rad | Nika Valić | 21.1.2026. |
 | 0.0.57 | Plan rada upisan | Nika Valić | 21.1.2026. |
 | 0.0.58 | Dodana tablica rada | Nika Valić | 22.1.2026. |
+| 0.0.59 | Dodan dijagram pregleda promjena | Nika Valić | 22.1.2026. |
 
 
 <!-- Nemoj brisati komentar! -->
