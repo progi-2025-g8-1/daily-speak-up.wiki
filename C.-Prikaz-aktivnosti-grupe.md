@@ -95,6 +95,15 @@
 
 ## Dijagram pregleda promjena
  
+<img alt="KristijanBilanovic&#39;s Commits" src="https://github.com/user-attachments/assets/fd018923-aedb-40c9-a573-8cc8673b67ee" />
+<img alt="Lara7260&#39;s Commits" src="https://github.com/user-attachments/assets/43c249e0-a8d4-4a6c-b73d-6c8de8666ef2" />
+<img alt="LaraDesnica&#39;s Commits" src="https://github.com/user-attachments/assets/7d1f0f94-49d5-4295-9973-06d11dba4ff3" />
+<img alt="mate7589&#39;s Commits" src="https://github.com/user-attachments/assets/3cccc80c-0363-4ca8-846a-493a5f87f748" />
+<img alt="cappig&#39;s Commits" src="https://github.com/user-attachments/assets/663f61b4-7073-4a93-9a3b-af728fb9e250" />
+<img alt="EmilPopovic&#39;s Commits" src="https://github.com/user-attachments/assets/76290bba-cef6-4f8f-bd22-5f9a35575cd0" />
+<img alt="wavetoc520&#39;s Commits" src="https://github.com/user-attachments/assets/f3373e63-5ac7-4e15-82e5-e349b299c953" />
+
+
 ## Kjučni izazovi i rješenja
 
 ### 1. Migracija s Auth0 na SuperTokens
