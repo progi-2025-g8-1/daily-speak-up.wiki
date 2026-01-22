@@ -27,6 +27,72 @@
 
 ## Tablica aktivnosti
 
+| Zadatak | E. Popović | M. Jurasić | L. Brečić | M. Jakovljev | K. Bilanović | L. Desnica | N. Valić | Utrošeno vremena [sati] | Napomena |
+|---------|------------|------------|-----------|--------------|--------------|------------|----------|-------------------------|----------|
+| Backend | Vodi | Sudjeluje | | | | | | 12 | |
+| Frontend | Review | Review | Vodi | Sudjeluje | Sudjeluje | Sudjeluje | | 15 | |
+| UI/UX | Review | Review | Sudjeluje | Sudjeluje | Sudjeluje | | Vodi | 8 | |
+| DevOps | Vodi | Sudjeluje | | | | | | 1 | |
+| Dokumentacija | Sudjeluje | Vodi | Sudjeluje | Sudjeluje | Sudjeluje | Sudjeluje | Sudjeluje | 10 | |
+| Arhitektura | Vodi | Sudjeluje | Review | | | | | 7 | |
+| Testiranje | Sudjeluje | Vodi | Sudjeluje | | Sudjeluje | | | 5 | |
+| Postavljanje githuba | Vodi | Sudjeluje | Informirana | Informiran | Informiran | Informirana | Informirana | 2 | |
+| Struktura projekta | Vodi | Review | Informirana | Informiran | Informiran | Informirana | Informirana | 2 | |
+| Dodavanje dokumentacije | Sudjeluje | Sudjeluje | | | Sudjeluje | | Sudjeluje | 1 | |
+| Identifikacija funkcionalnih zahtjeva | Review | Sudjeluje | | Vodi | | | | 3 | |
+| Identifikacija nefunkcionalnih zahtjeva | Review | Review | Vodi | | Sudjeluje | | | 2 | |
+| Identifikacija dionika | Review | Review | | | | Sudjeluje | Vodi | 2 | |
+| Identifikacija use-caseova | Vodi | Sudjeluje | | | | | | 3 | |
+| Pisanje uputa za git | Review | Vodi | Informirana | Informiran | Informiran | Informirana | Informirana | 3 | Dogovoreno nakon sastanka 16.10.2025. |
+| Template Issues | Vodi | Review | Informirana | Informiran | Informiran | Informirana | Informirana | 1 | Dogovoreno nakon sastanka 16.10.2025. |
+| Kreirao test env na serveru | Vodi | Informiran | | | | | | 1 | |
+| README, Issue templates, git hook | Sudjeluje | Sudjeluje | | | | | | 4 | |
+| Dodao github project workflows | Vodi | Informiran | | | | | | 1 | |
+| Razraden dokument o planu rada | Vodi | Review | Review | | | | | 2 | |
+| Dodavanje obrazaca uporabe | Sudjeluje | Vodi | | | | | | 5 | |
+| Napravljen dijagram obrazaca cijelog sustava | | | | | | Sudjeluje | Vodi | 3 | |
+| Napravljeni dijagrami obrasca za određene funkcionalnosti | | | | | | Vodi | Vodi | 2 | |
+| API boilerplate | Vodi | | | | | | | 3 | |
+| Implementacija modela baze | Vodi | Sudjeluje | Informirana | Informiran | Informiran | Informirana | Informirana | 4 | |
+| Implemementacija logina | Vodi | Sudjeluje | Informirana | | | | | 8 | |
+| Dokumentacija baze podataka | | | | Vodi | | | | 3 | |
+| Implementiran GeminiService | Review | | | Vodi | | | | 4 | |
+| Napisana arhitektura | Review | | | | | Informirana | Vodi | 3 | |
+| Izrađeni sekvencijski dijagrami | | | | | | Vodi | Vodi | 3 | |
+| Sustav za slanje emailova | Review | Review | | | Vodi | | | 5 | |
+| Landing page | Review | Review | Vodi | | | | | 5 | |
+| Home page | Review | Review | | | Vodi | Sudjeluje | | 5 | |
+| Onboarding backend | Vodi | Sudjeluje | Sudjeluje | | Sudjeluje | | | 8 | |
+| Onboarding frontend | Sudjeluje | Sudjeluje | Vodi | | Informiran | | | 6 | |
+| Gumb za generiranje teme | Review | Review | Vodi | | | | | 5 | |
+| Deployment na server | Vodi | Sudjeluje | | | | | | 4 | |
+| Napravljen ER dijagram baze podataka | | | | Vodi | | | | 2 | |
+| Napravljena stranica profila | | | | Vodi | | | | 4 | |
+| Gledanje tuđih racuna | | | | Vodi | | | | 6 | |
+| Napravljen UML dijagram stanja | | | | | | Vodi | Informirana | 2 | |
+| Napravljen UML dijagram aktivnosti | | | | | | Vodi | Informirana | 1 | |
+| Napravljen dijagram razmještaja | | | | | | Vodi | Informirana | 2 | |
+| Implementiran FCMService | Review | Informiran | | | | Vodi | | 3 | |
+| Napravljen dijagram komponenata | | | | | | Vodi | Informirana | 3 | |
+| Popravljena responzivnost | | | | | Sudjeluje | Vodi | | 3 | |
+| Dodana opcija prijevoda aplikacije na hrvatski i engleski | | Review | Vodi | | | | Vodi | 5 | |
+| Funkcionalnost prijatelja | Vodi | | | Vodi | | | Vodi | 6 | |
+| Završna prezentacija | | | | | | Vodi | Vodi | 2 | |
+| Implementacija sustava administratora i moderatora | Review | Review | Sudjeluje | | Vodi | | | 48 | |
+| Implementacija snimanja videzapisa | Review | Review | | | Vodi | | | 4 | |
+| Implementacija DB seedera | Review | Review | | | Vodi | | | 2 | |
+| Implementacija brisanja računa | Review | Review | | | Vodi | | | 4 | |
+| Implementacija pregleda videa trenutnog korisnika | Review | Sudjeluje | | | Vodi | | | 4 | |
+| Implementacija promjene teme | Review | Review | Vodi | | | | | 5 | |
+| Upload i snimanje profilne | Sudjeluje | Review | Vodi | | | | | 4 | |
+| Funkcionalnost predraživanja | Vodi | | | | Review | | | 2 | |
+| Backend sustava prijateljstva | Vodi | | | Review | | | Informirana | 4 | |
+| Testiranje komponenti | Vodi | | | | | | | 3 | |
+| Integracijsko testiranje | Vodi | | | | | | | 3 | |
+| E2E testiranje | Vodi | | | | | | | 4 | |
+| Završni popravci | Vodi | Sudjeluje | | | | | | 12 | |
+
+
 ## Dijagram pregleda promjena
  
 ## Kjučni izazovi i rješenja
